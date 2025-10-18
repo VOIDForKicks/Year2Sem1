@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    
+        <% include partials/head %>
+        <div class="wrapper">
+            <h1><%= title %></h1>
+            <div class="ra-r"></div>
+            <body>
+            <table class="table table-inverse">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>ID</th>
+        <th>Training Date</th>
+        <th>Card Deatails</th>
+        <th>Timestamp</th>
+        
+
+      </tr>
+    </thead>
+
+    <tbody>
+      <% for(var i=0; i < traininglist.length; i++) { %>
+     <tr>
+
+       <td><%= traininglist[i].name %></td>
+       <td><%= traininglist[i].id %></td>
+       <td><%= traininglist[i].sessionTime %>
+       <td><%= traininglist[i].cardDetails %></td>
+       <td><%= traininglist[i].timestamps %></td>
+
+
+     </tr>
+  <% } %>
+    </tbody>
+
+  </table>
+
+</body>
+</div>
+</div>
+<% include partials/foot %>
+
+</html>
